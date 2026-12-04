@@ -44,3 +44,18 @@ footer {
   footer .brand { justify-content: center; }
   footer .yarn-track { bottom: 8px; }
 }
+
+/* 2.6 — Luxury Yarn: photographic crochet borders and live navigation. */
+footer.luxury-footer{display:block;position:relative;isolation:isolate;overflow:hidden;width:100%;padding:clamp(48px,6vw,78px) 5% clamp(110px,12vw,165px);color:#fff4f4;background:radial-gradient(ellipse at 50% 0,#49314888,transparent 70%),linear-gradient(#211923bb,#211923bb),url('assets/footer-texture.webp') center/180px auto repeat;border:0;text-align:center}
+.luxury-footer::before,.luxury-footer::after{content:'';position:absolute;left:0;right:0;pointer-events:none;z-index:-1;background-repeat:no-repeat;background-position:center;background-size:100% 100%}
+.luxury-footer::before{top:0;height:clamp(18px,3.5vw,46px);background-image:url('assets/footer-braid.webp');filter:drop-shadow(0 5px 6px #0007)}
+.luxury-footer::after{bottom:0;height:clamp(75px,9vw,130px);background-image:url('assets/footer-yarn.webp');background-size:cover;background-position:center bottom;mask-image:linear-gradient(transparent,black 24%)}
+.footer-content{max-width:1150px;margin:auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;align-items:center;gap:clamp(20px,4vw,60px)}
+.luxury-footer .brand{justify-content:center;flex-direction:column;white-space:normal;font-size:clamp(30px,3vw,44px);line-height:1.15;color:#fff4f4}
+.luxury-footer .brand img{width:84px;height:84px;filter:drop-shadow(0 6px 8px #0008)}
+.luxury-footer .brand small{color:#d9a7e4;font-size:10px;letter-spacing:2.5px;margin-top:10px}
+.luxury-footer .footer-motto{font-family:'Playfair Display',Georgia,serif;font-style:italic;color:#f3dce9;font-size:18px;margin:12px 0 0}
+.footer-thread{display:flex;align-items:center;justify-content:center;gap:9px;color:#d3a1dd;font-size:24px;margin:8px auto 0;max-width:220px}.footer-thread::before,.footer-thread::after{content:'';height:3px;flex:1;border-radius:50%;background:repeating-linear-gradient(120deg,#d8a7e4 0 2px,#93649e 2px 4px)}
+.luxury-footer .footer-nav{display:grid;gap:0;justify-content:stretch;min-width:0}.luxury-footer .footer-nav a{padding:11px 8px;border-bottom:1px solid #d8a7e433;font-family:'Playfair Display',Georgia,serif;font-size:17px;color:#fff4f4}.luxury-footer .footer-nav a:last-child{border:0}.luxury-footer .footer-nav a:hover{color:#e1b1ec}
+.footer-contact{display:grid;justify-items:center;gap:22px}.luxury-footer .footer-wa{display:block;background:linear-gradient(135deg,#ad77bd,#80528f);border:2px dashed #f3d4f5;outline:3px solid #9c6bab;border-radius:40px;padding:14px 19px;color:white;box-shadow:0 8px 18px #0005;font-size:14px;line-height:1.4;text-align:center}.luxury-footer .footer-wa:hover{background:#9d6aaf}.luxury-footer .footer-contact small{color:#e7d5e5;font-size:12px}.luxury-footer a:focus-visible{outline:3px solid #fff;outline-offset:5px}.luxury-footer .yarn-track{bottom:8px;z-index:1}
+@media(max-width:767px){footer.luxury-footer{padding:42px 24px 110px;background-size:auto,auto,180px auto}.footer-content{grid-template-columns:minmax(0,1fr);gap:22px;max-width:380px}.luxury-footer .footer-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px}.luxury-footer .footer-nav a:last-child{border-bottom:1px solid #d8a7e433}.luxury-footer .footer-wa{max-width:100%}.luxury-footer::after{height:90px;background-size:auto 100%;background-position:center bottom}.luxury-footer .brand img{width:72px;height:72px}}
