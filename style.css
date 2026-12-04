@@ -21,3 +21,26 @@ footer {
 
 /* Retrato de la creadora */
 .rossi-portrait{margin:24px auto;max-width:340px;padding:9px;background:#fff8f5;border:2px dashed #b78cae;border-radius:90px 90px 20px 20px;box-shadow:0 18px 36px #52324c30,0 3px 9px #52324c20;overflow:hidden}.rossi-portrait img{display:block;width:100%;height:auto;aspect-ratio:555/900;object-fit:cover;border-radius:80px 80px 12px 12px}.rossi-portrait figcaption{text-align:center;padding:10px 4px 4px;font-size:.8rem;color:#67456c;letter-spacing:.06em}
+
+/* 2.5 — Footer responsive: una sola textura, sin mosaicos en móvil. */
+@media (max-width: 767px) {
+  footer {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 16px;
+    padding: 32px 20px 86px;
+    width: 100%;
+    overflow: hidden;
+    background-size: cover, cover;
+    background-repeat: no-repeat, no-repeat;
+    background-position: center, center;
+  }
+  footer > * { max-width: 100%; }
+  footer > p { margin: 0; }
+  footer .brand { justify-content: center; }
+  footer .yarn-track { bottom: 8px; }
+}
